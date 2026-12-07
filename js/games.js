@@ -28,5 +28,21 @@ window.NOLLGAMES_GAMES = [
       // The game app opens pages under metarace2/ directly; keep those file names stable.
       legal: "./metarace2/legal.html"
     }
+  },
+  {
+    id: "tankpop",
+    title: "TANK POP",
+    genre: "Casual Shooting Game",
+    platforms: ["Android"],
+    // Built from the game's title art (TankShooter Assets/Game/Title/); only the centre 900 px shows in the 4:3 card.
+    image: "./images/games/tankpop-keyart-1200x675.jpg",
+    description: "쏘고, 부수고, 강해져라!
+하늘에서 떨어지는 돌을 시원하게 터뜨리는 탱크 슈팅, 탱크팝!",
+    links: {
+      // Play package of the TankShooter project; the store page opens only after launch.
+      googlePlay: "https://play.google.com/store/apps/details?id=com.ewenter.TankShooter",
+      // The game app opens pages under tankshooter/ directly; keep those file names stable.
+      legal: "./tankshooter/legal.html"
+    }
   }
 ];
