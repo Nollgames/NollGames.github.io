@@ -293,6 +293,16 @@ h3 {
   transition: all 0.2s ease;
 }
 
+/* "Coming soon" tag for a game whose store page is not open yet (js/games.js comingSoon). */
+.game-soon {
+  padding: 10px 15px;
+  border-radius: 11px;
+  background: #fff1e0;
+  color: #e07b00;
+  font-size: 13px;
+  font-weight: 800;
+}
+
 .game-links a:hover {
   background: #3867f2;
   color: white;

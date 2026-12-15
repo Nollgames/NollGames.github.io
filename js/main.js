@@ -99,6 +99,7 @@
           <h3>${esc(g.title)}</h3>
           <p>${esc(g.description).replace(/\n/g, "<br>")}</p>
           <div class="game-links">
+            ${g.comingSoon ? `<span class="game-soon">${esc(g.comingSoon)}</span>` : ""}
             ${renderLink(g.links?.googlePlay, "Google Play")}
             ${renderLink(g.links?.appStore, "App Store")}
             ${renderLink(g.links?.detail, "자세히 보기")}
