@@ -1,3 +1,6 @@
+// Browser language decides the Tank Pop card art and copy (see the tankpop entry).
+const IS_KOREAN_VISITOR = (navigator.language || "").toLowerCase().startsWith("ko");
+
 window.NOLLGAMES_GAMES = [
   {
     id: "nollpang",
@@ -34,10 +37,15 @@ window.NOLLGAMES_GAMES = [
     title: "TANK POP",
     genre: "Casual Shooting Game",
     platforms: ["Android"],
-    // Built from the game's title art (TankShooter Assets/Game/Title/); only the centre 900 px shows in the 4:3 card.
-    image: "./images/games/tankpop-keyart-1200x675.jpg",
-    description: "쏘고, 부수고, 강해져라!
-하늘에서 떨어지는 돌을 시원하게 터뜨리는 탱크 슈팅, 탱크팝!",
+    // Korean visitors get the Korean-logo art and copy, everyone else the English ones.
+    // The static card in index.html (no-JS visitors, crawlers) stays Korean; keep its text in sync with the ko branch.
+    // Art is built from the game's title art (TankShooter Assets/Game/Title/); only the centre 900 px shows in the 4:3 card.
+    image: IS_KOREAN_VISITOR
+      ? "./images/games/tankpop-keyart-1200x675.jpg"
+      : "./images/games/tankpop-keyart-en-1200x675.jpg",
+    description: IS_KOREAN_VISITOR
+      ? "쏘고, 부수고, 강해져라!\n떨어지는 돌을 시원하게 부수는 탱크 슈팅, 탱크팝!"
+      : "Shoot, smash, power up!\nSmash falling rocks in this tank shooter, Tank Pop!",
     links: {
       // Play package of the TankShooter project; the store page opens only after launch.
       googlePlay: "https://play.google.com/store/apps/details?id=com.ewenter.TankShooter",
