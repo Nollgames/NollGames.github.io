@@ -46,9 +46,12 @@ window.NOLLGAMES_GAMES = [
     description: IS_KOREAN_VISITOR
       ? "쏘고, 부수고, 강해져라!\n떨어지는 돌을 시원하게 부수는 탱크 슈팅, 탱크팝!"
       : "Shoot, smash, power up!\nSmash falling rocks in this tank shooter, Tank Pop!",
+    // Before launch the store page does not open: no Play link, a "coming soon" tag instead (main.js renders comingSoon).
+    // Launch day: set googlePlay to https://play.google.com/store/apps/details?id=com.ewenter.TankShooter, drop comingSoon,
+    // move this card to the top, and do the same in index.html's static card.
+    comingSoon: IS_KOREAN_VISITOR ? "출시 예정" : "Coming soon",
     links: {
-      // Play package of the TankShooter project; the store page opens only after launch.
-      googlePlay: "https://play.google.com/store/apps/details?id=com.ewenter.TankShooter",
+      googlePlay: "#",
       // The game app opens pages under tankshooter/ directly; keep those file names stable.
       legal: "./tankshooter/legal.html"
     }
